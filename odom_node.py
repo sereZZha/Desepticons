@@ -171,7 +171,9 @@ class LidarImuOdomNode(Node):
             shifted = pts_rot + t
             max_dist = 0.45 if it < 5 else 0.18
             dists, idxs = self.kf_tree.query(shifted, distance_upper_bound=max_dist)
-            mask = (dists < max_dist) & self.kf_valid_seg[idxs]
+            in_range = dists < max_dist
+            safe_idxs = np.where(in_range, idxs, 0)
+            mask = in_range & self.kf_valid_seg[safe_idxs]
             if np.sum(mask) < 20:
                 break
             matched_pts = self.kf_pts[idxs[mask]]
