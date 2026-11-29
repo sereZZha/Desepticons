@@ -96,7 +96,7 @@ class LidarImuOdomNode(Node):
         self.kf_yaw = 0.0
 
         # Публикация 40 Гц симуляционного времени (норма >= 20 Гц)
-        self.timer = self.create_timer(0.025, self.publish_odom)
+        self.timer = self.create_timer(0.01, self.publish_odom)
         self.get_logger().info('T4 Point-to-Line LiDAR+IMU Odom node started')
 
     def imu_cb(self, msg: Imu):
@@ -115,6 +115,8 @@ class LidarImuOdomNode(Node):
             self.gyro_x = av.x
             self.gyro_y = av.y
             self.gyro_z = av.z
+        if self.initialized:
+            self.publish_odom()
 
     def scan_to_points(self, msg: LaserScan) -> np.ndarray:
         ranges = np.asarray(msg.ranges, dtype=np.float64)
