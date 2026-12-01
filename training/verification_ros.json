@@ -1,0 +1,135 @@
+{
+  "weights_sha256": "c70f0102f4e1b38455cf358909e8bc90b596e23f549f0445725f4682edd78c9a",
+  "simulator": "go1-sim:v1.0, public MuJoCo Lowlevel",
+  "independent_ros_episodes": [
+    {
+      "episode": 1,
+      "forward_m": 3.0004618637107576,
+      "seconds": 9.470000001,
+      "rate_hz": 94.2,
+      "max_gap_ms": 22.00000000000024,
+      "max_step_deg": 4.0000046647695875,
+      "early_command": false,
+      "speed_mps": 0.3
+    },
+    {
+      "episode": 2,
+      "forward_m": 3.0018344020806214,
+      "seconds": 9.062000001000001,
+      "rate_hz": 92.8,
+      "max_gap_ms": 25.9999999999998,
+      "max_step_deg": 4.0000046647695875,
+      "early_command": true,
+      "speed_mps": 0.3
+    },
+    {
+      "episode": 3,
+      "forward_m": 3.0006950990205334,
+      "seconds": 9.534000001,
+      "rate_hz": 92.2,
+      "max_gap_ms": 27.99999999999958,
+      "max_step_deg": 4.0000046647695875,
+      "early_command": false,
+      "speed_mps": 0.3
+    },
+    {
+      "episode": 4,
+      "forward_m": 3.0027030089810642,
+      "seconds": 9.864000001,
+      "rate_hz": 83.0,
+      "max_gap_ms": 30.00000000000025,
+      "max_step_deg": 4.0000046647695875,
+      "early_command": true,
+      "speed_mps": 0.3
+    },
+    {
+      "episode": 5,
+      "forward_m": 3.000856113462658,
+      "seconds": 9.968000001,
+      "rate_hz": 85.0,
+      "max_gap_ms": 38.000000000000256,
+      "max_step_deg": 4.0000046647695875,
+      "early_command": false,
+      "speed_mps": 0.3
+    },
+    {
+      "episode": 6,
+      "forward_m": 3.0024604811858633,
+      "seconds": 9.664000001000002,
+      "rate_hz": 85.0,
+      "max_gap_ms": 25.9999999999998,
+      "max_step_deg": 4.0000046647695875,
+      "early_command": true,
+      "speed_mps": 0.3
+    },
+    {
+      "episode": 7,
+      "forward_m": 3.0002749686006096,
+      "seconds": 9.682000000999999,
+      "rate_hz": 83.8,
+      "max_gap_ms": 43.999999999999595,
+      "max_step_deg": 4.0000046647695875,
+      "early_command": false,
+      "speed_mps": 0.3
+    },
+    {
+      "episode": 8,
+      "forward_m": 3.0022174279638323,
+      "seconds": 9.882000000999998,
+      "rate_hz": 85.4,
+      "max_gap_ms": 24.00000000000091,
+      "max_step_deg": 4.0000046647695875,
+      "early_command": true,
+      "speed_mps": 0.3
+    },
+    {
+      "episode": 9,
+      "forward_m": 3.001623217909275,
+      "seconds": 9.910000001,
+      "rate_hz": 84.8,
+      "max_gap_ms": 40.000000000000036,
+      "max_step_deg": 4.0000046647695875,
+      "early_command": false,
+      "speed_mps": 0.3
+    },
+    {
+      "episode": 10,
+      "forward_m": 3.0034325357425895,
+      "seconds": 8.980000001,
+      "rate_hz": 92.4,
+      "max_gap_ms": 40.000000000000036,
+      "max_step_deg": 4.0000046647695875,
+      "early_command": true,
+      "speed_mps": 0.3
+    }
+  ],
+  "offline_ros_episode": {
+    "forward_m": 3.003654080001087,
+    "seconds": 9.466,
+    "rate_hz": 94.4,
+    "max_gap_ms": 24.00000000000002,
+    "max_step_deg": 4.0000046647695875,
+    "early_command": false,
+    "speed_mps": 0.3
+  },
+  "endurance_mujoco": [
+    {
+      "seed": 5301,
+      "forward_m": 30.125134027598797,
+      "lateral_m": -0.0535507574004076,
+      "seconds": 90.00199999996815,
+      "fell": false,
+      "reward": 0.7408715111925842,
+      "blocked": 0
+    },
+    {
+      "seed": 5302,
+      "forward_m": 30.12225045125982,
+      "lateral_m": -0.05774486278279789,
+      "seconds": 90.00199999996815,
+      "fell": false,
+      "reward": 0.7400857279306682,
+      "blocked": 0
+    }
+  ]
+}

@@ -1,0 +1,354 @@
+{
+  "date": "2026-12-01",
+  "base_commit": "5ead9315b1fbd2038dffe9f463f1ad2480b31144",
+  "image_tag": "go1-participant:combined",
+  "platform": "linux/amd64",
+  "user": "participant",
+  "ping_offline": true,
+  "weights_sha256": "c70f0102f4e1b38455cf358909e8bc90b596e23f549f0445725f4682edd78c9a",
+  "retrained_weights_identical": true,
+  "T2": {
+    "task": "T2",
+    "rate_hz": 82.4,
+    "max_gap_ms": 41.999999999999815,
+    "valid_target": true,
+    "nan_rejected": true,
+    "watchdog_hold": true
+  },
+  "T3": {
+    "accelerated": [
+      {
+        "trials": 10,
+        "successes": 10,
+        "speed_mps": 0.3,
+        "mean_seconds_to_3m": 9.443800000000325,
+        "baseline_example": {
+          "seed": 12500,
+          "forward_m": 0.7301182550010993,
+          "lateral_m": 0.007004963262246797,
+          "seconds": 8.001999999999843,
+          "fell": false,
+          "reward": -0.07898498055984592,
+          "blocked": 0
+        },
+        "episodes": [
+          {
+            "seed": 12500,
+            "forward_m": 3.0007069329177334,
+            "lateral_m": -0.01400773265019939,
+            "seconds": 9.43200000000032,
+            "fell": false,
+            "reward": 0.7748114820387162,
+            "blocked": 0
+          },
+          {
+            "seed": 12501,
+            "forward_m": 3.000143194127136,
+            "lateral_m": -0.00607688078622981,
+            "seconds": 9.442000000000323,
+            "fell": false,
+            "reward": 0.7770002917621814,
+            "blocked": 0
+          },
+          {
+            "seed": 12502,
+            "forward_m": 3.0002032126479796,
+            "lateral_m": -0.01461234668072281,
+            "seconds": 9.46200000000033,
+            "fell": false,
+            "reward": 0.7763095787398803,
+            "blocked": 0
+          },
+          {
+            "seed": 12503,
+            "forward_m": 3.0001600052826527,
+            "lateral_m": -0.0075554508406548565,
+            "seconds": 9.458000000000329,
+            "fell": false,
+            "reward": 0.7778541371082959,
+            "blocked": 0
+          },
+          {
+            "seed": 12504,
+            "forward_m": 3.000169579378188,
+            "lateral_m": -0.001962973328196449,
+            "seconds": 9.426000000000318,
+            "fell": false,
+            "reward": 0.7772226608417679,
+            "blocked": 0
+          },
+          {
+            "seed": 12505,
+            "forward_m": 3.0002735393754056,
+            "lateral_m": -0.012969102025366039,
+            "seconds": 9.424000000000317,
+            "fell": false,
+            "reward": 0.774979047017581,
+            "blocked": 0
+          },
+          {
+            "seed": 12506,
+            "forward_m": 3.000193520765242,
+            "lateral_m": -0.008181023305886187,
+            "seconds": 9.454000000000327,
+            "fell": false,
+            "reward": 0.7772553356539809,
+            "blocked": 0
+          },
+          {
+            "seed": 12507,
+            "forward_m": 3.0003439382132124,
+            "lateral_m": -0.0076130240033961405,
+            "seconds": 9.458000000000329,
+            "fell": false,
+            "reward": 0.7776546336468104,
+            "blocked": 0
+          },
+          {
+            "seed": 12508,
+            "forward_m": 3.000013577225355,
+            "lateral_m": -0.009339339949314934,
+            "seconds": 9.452000000000327,
+            "fell": false,
+            "reward": 0.7769974701836913,
+            "blocked": 0
+          },
+          {
+            "seed": 12509,
+            "forward_m": 3.0002773673463032,
+            "lateral_m": -0.008420629355041509,
+            "seconds": 9.43000000000032,
+            "fell": false,
+            "reward": 0.776082487714344,
+            "blocked": 0
+          }
+        ]
+      },
+      {
+        "trials": 10,
+        "successes": 10,
+        "speed_mps": 0.3,
+        "mean_seconds_to_3m": 9.441200000000324,
+        "baseline_example": {
+          "seed": 83000,
+          "forward_m": 0.7289335647064815,
+          "lateral_m": 0.015082004493589471,
+          "seconds": 8.001999999999843,
+          "fell": false,
+          "reward": -0.08107045716132905,
+          "blocked": 0
+        },
+        "episodes": [
+          {
+            "seed": 83000,
+            "forward_m": 3.000472829021355,
+            "lateral_m": -0.006834179602632384,
+            "seconds": 9.424000000000317,
+            "fell": false,
+            "reward": 0.7761832854529396,
+            "blocked": 0
+          },
+          {
+            "seed": 83001,
+            "forward_m": 3.000175043181874,
+            "lateral_m": -0.010650297838787709,
+            "seconds": 9.438000000000322,
+            "fell": false,
+            "reward": 0.7760642387350021,
+            "blocked": 0
+          },
+          {
+            "seed": 83002,
+            "forward_m": 3.000495487870592,
+            "lateral_m": 0.0006351561789012805,
+            "seconds": 9.454000000000327,
+            "fell": false,
+            "reward": 0.7789589494635236,
+            "blocked": 0
+          },
+          {
+            "seed": 83003,
+            "forward_m": 3.000577704891373,
+            "lateral_m": -0.013478263300548576,
+            "seconds": 9.426000000000318,
+            "fell": false,
+            "reward": 0.7746787818934479,
+            "blocked": 0
+          },
+          {
+            "seed": 83004,
+            "forward_m": 3.000618185306484,
+            "lateral_m": 0.001956233478653843,
+            "seconds": 9.424000000000317,
+            "fell": false,
+            "reward": 0.7768981943055042,
+            "blocked": 0
+          },
+          {
+            "seed": 83005,
+            "forward_m": 3.0002382093411857,
+            "lateral_m": 0.0010515410341454083,
+            "seconds": 9.426000000000318,
+            "fell": false,
+            "reward": 0.7775854580768378,
+            "blocked": 0
+          },
+          {
+            "seed": 83006,
+            "forward_m": 3.0005381338463044,
+            "lateral_m": 0.0026438496953954393,
+            "seconds": 9.448000000000325,
+            "fell": false,
+            "reward": 0.7783411828910274,
+            "blocked": 0
+          },
+          {
+            "seed": 83007,
+            "forward_m": 3.000195190572076,
+            "lateral_m": -0.013762758838592385,
+            "seconds": 9.46200000000033,
+            "fell": false,
+            "reward": 0.7764919917139662,
+            "blocked": 0
+          },
+          {
+            "seed": 83008,
+            "forward_m": 3.000302064219682,
+            "lateral_m": -0.008820666415206208,
+            "seconds": 9.46000000000033,
+            "fell": false,
+            "reward": 0.7773192254638063,
+            "blocked": 0
+          },
+          {
+            "seed": 83009,
+            "forward_m": 3.0004595683509083,
+            "lateral_m": -0.006650059145997533,
+            "seconds": 9.450000000000326,
+            "fell": false,
+            "reward": 0.7775247495216727,
+            "blocked": 0
+          }
+        ]
+      }
+    ],
+    "public_ros": [
+      {
+        "episode": 1,
+        "forward_m": 3.001872540576014,
+        "seconds": 10.472000001,
+        "rate_hz": 73.8,
+        "max_gap_ms": 42.0000000000007,
+        "max_step_deg": 4.0000046647695875,
+        "early_command": false,
+        "speed_mps": 0.3
+      },
+      {
+        "episode": 2,
+        "forward_m": 3.0023975501437223,
+        "seconds": 10.874000000999999,
+        "rate_hz": 75.0,
+        "max_gap_ms": 38.000000000000256,
+        "max_step_deg": 4.0000046647695875,
+        "early_command": true,
+        "speed_mps": 0.3
+      },
+      {
+        "episode": 3,
+        "forward_m": 3.0008572167645275,
+        "seconds": 10.172000000999999,
+        "rate_hz": 79.6,
+        "max_gap_ms": 45.999999999999375,
+        "max_step_deg": 4.0000046647695875,
+        "early_command": false,
+        "speed_mps": 0.3
+      },
+      {
+        "episode": 4,
+        "forward_m": 3.0004592498336025,
+        "seconds": 10.976000001,
+        "rate_hz": 71.8,
+        "max_gap_ms": 33.99999999999981,
+        "max_step_deg": 4.0000046647695875,
+        "early_command": true,
+        "speed_mps": 0.3
+      },
+      {
+        "episode": 5,
+        "forward_m": 3.000436297382201,
+        "seconds": 11.982000001,
+        "rate_hz": 76.0,
+        "max_gap_ms": 30.000000000001137,
+        "max_step_deg": 4.0000046647695875,
+        "early_command": false,
+        "speed_mps": 0.3
+      },
+      {
+        "episode": 6,
+        "forward_m": 3.0002779151337053,
+        "seconds": 11.016000001,
+        "rate_hz": 70.0,
+        "max_gap_ms": 40.000000000000924,
+        "max_step_deg": 4.0000046647695875,
+        "early_command": true,
+        "speed_mps": 0.3
+      },
+      {
+        "episode": 7,
+        "forward_m": 3.004532209028361,
+        "seconds": 14.344000001000001,
+        "rate_hz": 68.4,
+        "max_gap_ms": 44.00000000000048,
+        "max_step_deg": 4.0000046647695875,
+        "early_command": false,
+        "speed_mps": 0.3
+      },
+      {
+        "episode": 8,
+        "forward_m": 3.0018292138810185,
+        "seconds": 11.994000001,
+        "rate_hz": 74.4,
+        "max_gap_ms": 41.999999999999815,
+        "max_step_deg": 4.0000046647695875,
+        "early_command": true,
+        "speed_mps": 0.3
+      },
+      {
+        "episode": 9,
+        "forward_m": 3.0006291487152574,
+        "seconds": 11.054000000999999,
+        "rate_hz": 76.4,
+        "max_gap_ms": 38.000000000000256,
+        "max_step_deg": 4.0000046647695875,
+        "early_command": false,
+        "speed_mps": 0.3
+      },
+      {
+        "episode": 10,
+        "forward_m": 3.0019893817416405,
+        "seconds": 12.986000001,
+        "rate_hz": 70.0,
+        "max_gap_ms": 40.000000000000036,
+        "max_step_deg": 4.0000046647695875,
+        "early_command": true,
+        "speed_mps": 0.3
+      }
+    ],
+    "offline_ros": {
+      "forward_m": 3.00173624594324,
+      "seconds": 11.404,
+      "rate_hz": 81.0,
+      "max_gap_ms": 32.00000000000003,
+      "max_step_deg": 4.0000046647695875,
+      "early_command": false,
+      "speed_mps": 0.3
+    }
+  },
+  "T4": {
+    "task": "T4",
+    "odom_rate_hz": 187.6,
+    "tf_rate_hz": 146.2,
+    "odometry_displacement_m": 0.825694272615844,
+    "frames": "odom → trunk"
+  }
+}

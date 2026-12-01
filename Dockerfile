@@ -50,6 +50,8 @@ RUN chmod 755 /entrypoint.sh
 RUN useradd -m -s /bin/bash participant
 COPY safety_block.py /home/participant/safety_block.py
 COPY odom_node.py /home/participant/odom_node.py
+COPY t3_node.py t3_policy.py /home/participant/
+COPY training/t3_weights.json /home/participant/t3_weights.json
 USER participant
 WORKDIR /home/participant
 
