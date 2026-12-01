@@ -44,6 +44,23 @@ RUN source /opt/ros/humble/setup.bash \
     && python3 -c "from unitree_go.msg import LowCmd, LowState; import mujoco; m = mujoco.MjModel.from_xml_path('/opt/mujoco_menagerie/unitree_go1/scene.xml'); assert m.nu == 12"
 
 
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    ros-humble-nav2-controller \
+    ros-humble-nav2-planner \
+    ros-humble-nav2-behaviors \
+    ros-humble-nav2-bt-navigator \
+    ros-humble-nav2-lifecycle-manager \
+    ros-humble-nav2-navfn-planner \
+    ros-humble-nav2-regulated-pure-pursuit-controller \
+    && rm -rf /var/lib/apt/lists/*
+RUN pip3 install --no-cache-dir opencv-contrib-python-headless==4.11.0.86
+
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    ros-humble-dwb-core \
+    ros-humble-dwb-critics \
+    ros-humble-dwb-plugins \
+    && rm -rf /var/lib/apt/lists/*
+
 COPY entrypoint.sh /entrypoint.sh
 RUN chmod 755 /entrypoint.sh
 
@@ -52,6 +69,7 @@ COPY safety_block.py /home/participant/safety_block.py
 COPY odom_node.py /home/participant/odom_node.py
 COPY t3_node.py t3_policy.py /home/participant/
 COPY training/t3_weights.json /home/participant/t3_weights.json
+COPY t5/ /home/participant/t5/
 USER participant
 WORKDIR /home/participant
 

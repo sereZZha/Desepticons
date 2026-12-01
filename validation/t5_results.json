@@ -1,0 +1,336 @@
+{
+  "date": "2026-12-01",
+  "image_tag": "go1-participant:t5",
+  "image_id": "sha256:b7076a937ba96a340cc34be1d9b0b33e6acb36c7734f97c6116e23b7c8d8059f",
+  "platform": "linux/amd64",
+  "runtime_user": "participant",
+  "ping_offline": true,
+  "unit_checks": 5,
+  "aruco_ros_inputs_checked": 5,
+  "other_modes_offline_started": [
+    "T2",
+    "T3",
+    "T4"
+  ],
+  "private_judge_run": false,
+  "goal_limits": {
+    "position_error_m": 0.5,
+    "yaw_error_deg": 30
+  },
+  "tests": {
+    "kinematic_narrow": {
+      "width_m": 1.0,
+      "environment": "kinematic_no_network",
+      "navigation_config": "pursuit_first_polygon",
+      "status": 4,
+      "position_error_m": 0.07378037072754266,
+      "yaw_error_deg": 0.1959300489477966,
+      "sim_seconds": 157.880000001,
+      "ids": [],
+      "truth": [
+        166.56,
+        22.626542114172693,
+        -0.006890726701596967,
+        0.003419624457732702
+      ],
+      "meets_goal": true
+    },
+    "kinematic_wide": {
+      "width_m": 2.0,
+      "environment": "kinematic_no_network",
+      "navigation_config": "pursuit_first_polygon",
+      "status": 4,
+      "position_error_m": 0.13629639548088476,
+      "yaw_error_deg": 1.712428183125263,
+      "sim_seconds": 152.44000000000003,
+      "ids": [],
+      "truth": [
+        160.08,
+        22.620388941184977,
+        0.46062905014250477,
+        0.02988750999948024
+      ],
+      "meets_goal": true
+    },
+    "kinematic_narrow_circle": {
+      "width_m": 1.0,
+      "environment": "kinematic_no_network",
+      "navigation_config": "pursuit_first_circle",
+      "status": 4,
+      "position_error_m": 0.319990339911795,
+      "yaw_error_deg": 14.216136552378911,
+      "sim_seconds": 176.55999999899998,
+      "ids": [],
+      "truth": [
+        182.239999999,
+        22.380048060945235,
+        0.004957250443796322,
+        0.2481183897521273
+      ],
+      "meets_goal": true
+    },
+    "kinematic_wide_circle": {
+      "width_m": 2.0,
+      "environment": "kinematic_no_network",
+      "navigation_config": "pursuit_first_circle",
+      "status": 4,
+      "position_error_m": 0.1883125088161823,
+      "yaw_error_deg": 5.498754462291956,
+      "sim_seconds": 125.2,
+      "ids": [],
+      "truth": [
+        132.16,
+        22.52492519504898,
+        0.28064285438394226,
+        -0.09597137012572501
+      ],
+      "meets_goal": true
+    },
+    "kinematic_wide_circle_pose_error": {
+      "width_m": 2.0,
+      "environment": "kinematic_no_network",
+      "navigation_config": "pursuit_first_circle",
+      "status": 4,
+      "position_error_m": 0.698695776271996,
+      "yaw_error_deg": 2.8322100110777826,
+      "sim_seconds": 140.16,
+      "ids": [],
+      "truth": [
+        147.32,
+        22.00137755526389,
+        0.3601226227465288,
+        -0.04943138980125238
+      ],
+      "meets_goal": false
+    },
+    "stock_short_wide_current": {
+      "width_m": 2.0,
+      "environment": "gazebo_lockstep_stock_cameras",
+      "navigation_config": "pursuit_first_polygon",
+      "status": 4,
+      "position_error_m": 0.20595986362643093,
+      "yaw_error_deg": 1.1714155489471734,
+      "sim_seconds": 4.449999999999999,
+      "ids": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "truth": [
+        12.918,
+        1.0011067280840145,
+        0.05276344592253261,
+        -0.02020924527303992
+      ],
+      "meets_goal": true,
+      "contact_diagnostic": {
+        "steps": 6132,
+        "max_step_gap_s": 0.002000000000000668,
+        "sustained_events": 4,
+        "events_by_pair": [
+          {
+            "pair": [
+              "go1::RR_calf::RR_calf_collision",
+              "ground_plane::link::collision"
+            ],
+            "count": 4
+          }
+        ]
+      }
+    },
+    "stock_short_wide": {
+      "width_m": 2.0,
+      "environment": "gazebo_lockstep_stock_cameras",
+      "navigation_config": "dwb_first_circle",
+      "status": 4,
+      "position_error_m": 0.229932216929841,
+      "yaw_error_deg": 2.1758318916028596,
+      "sim_seconds": 4.85,
+      "ids": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "truth": [
+        13.318,
+        0.978922275964589,
+        -0.030110329516988343,
+        -0.035211199214555275
+      ],
+      "meets_goal": true,
+      "contact_diagnostic": {
+        "steps": 6132,
+        "max_step_gap_s": 0.02000000000000135,
+        "sustained_events": 0,
+        "events_by_pair": []
+      }
+    },
+    "short_narrow_reduced_cameras": {
+      "width_m": 1.0,
+      "environment": "gazebo_lockstep_1_hz_cameras",
+      "navigation_config": "pursuit_first_circle",
+      "status": 4,
+      "position_error_m": 0.21230853572073494,
+      "yaw_error_deg": 9.643841413801109,
+      "sim_seconds": 4.600000000000001,
+      "ids": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "truth": [
+        13.89,
+        1.0028175383136204,
+        -0.06435900527446349,
+        0.1703010228512479
+      ],
+      "meets_goal": true,
+      "contact_diagnostic": {
+        "steps": 6626,
+        "max_step_gap_s": 0.13199999999999967,
+        "sustained_events": 0,
+        "events_by_pair": []
+      }
+    },
+    "wide_reduced_cameras_full_goal": {
+      "width_m": 2.0,
+      "environment": "gazebo_lockstep_1_hz_cameras",
+      "navigation_config": "dwb_first_circle",
+      "status": null,
+      "position_error_m": 11.718692713578355,
+      "yaw_error_deg": 164.81480952152148,
+      "sim_seconds": 117.94999999999999,
+      "ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        11
+      ],
+      "truth": [
+        126.951,
+        11.235613142040213,
+        -1.99738973514218,
+        -2.87404548485862
+      ],
+      "meets_goal": false,
+      "contact_diagnostic": {
+        "steps": 119023,
+        "max_step_gap_s": 0.18300000000000693,
+        "sustained_events": 50,
+        "events_by_pair": [
+          {
+            "pair": [
+              "course_wall_13::link::collision",
+              "go1::RL_thigh::RL_thigh_collision"
+            ],
+            "count": 26
+          },
+          {
+            "pair": [
+              "go1::FL_calf::FL_calf_collision",
+              "ground_plane::link::collision"
+            ],
+            "count": 1
+          },
+          {
+            "pair": [
+              "go1::RL_calf::RL_calf_collision",
+              "ground_plane::link::collision"
+            ],
+            "count": 13
+          },
+          {
+            "pair": [
+              "go1::RR_calf::RR_calf_collision",
+              "ground_plane::link::collision"
+            ],
+            "count": 10
+          }
+        ]
+      }
+    },
+    "narrow_no_cameras_full_goal": {
+      "width_m": 1.0,
+      "environment": "gazebo_lockstep_no_cameras",
+      "navigation_config": "pursuit_first_circle",
+      "status": null,
+      "position_error_m": 5.160332638140288,
+      "yaw_error_deg": 5.9893421876164075,
+      "sim_seconds": 226.0,
+      "ids": [],
+      "truth": [
+        236.847,
+        17.540669321157548,
+        0.018225704088742578,
+        -0.10431468662227118
+      ],
+      "meets_goal": false,
+      "contact_diagnostic": {
+        "steps": 229774,
+        "max_step_gap_s": 0.28300000000000125,
+        "sustained_events": 74,
+        "events_by_pair": [
+          {
+            "pair": [
+              "course_wall_14::link::collision",
+              "go1::RL_thigh::RL_thigh_collision"
+            ],
+            "count": 2
+          },
+          {
+            "pair": [
+              "go1::FR_calf::FR_calf_collision",
+              "ground_plane::link::collision"
+            ],
+            "count": 1
+          },
+          {
+            "pair": [
+              "go1::RL_calf::RL_calf_collision",
+              "ground_plane::link::collision"
+            ],
+            "count": 29
+          },
+          {
+            "pair": [
+              "go1::RR_calf::RR_calf_collision",
+              "ground_plane::link::collision"
+            ],
+            "count": 42
+          }
+        ]
+      }
+    },
+    "narrow_last_section": {
+      "width_m": 1.0,
+      "environment": "gazebo_lockstep_no_cameras",
+      "navigation_config": "pursuit_first_polygon",
+      "status": null,
+      "position_error_m": 7.089099167769331,
+      "yaw_error_deg": 8.208317084840916,
+      "sim_seconds": 90.6,
+      "ids": [],
+      "truth": [
+        101.395,
+        15.615893035535352,
+        0.016171273070920773,
+        -0.14140699588540614
+      ],
+      "meets_goal": false,
+      "contact_diagnostic": {
+        "steps": 95319,
+        "max_step_gap_s": 0.0600000000000005,
+        "sustained_events": 0,
+        "events_by_pair": []
+      }
+    }
+  }
+}

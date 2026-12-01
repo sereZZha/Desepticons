@@ -8,7 +8,7 @@ case "$MODE" in
     cat << 'JSON'
 {
   "protocol_version": "1.0",
-  "supported_tasks": ["T2", "T3", "T4"],
+  "supported_tasks": ["T2", "T3", "T4", "T5"],
   "self_trained_rl": true,
   "preferred_speed_mps": 0.30
 }
@@ -40,8 +40,8 @@ JSON
     source /opt/ros/humble/setup.bash
     source /opt/unitree_ws/install/setup.bash
     export RMW_IMPLEMENTATION=rmw_cyclonedds_cpp
-    echo "Starting task $MODE..." >&2
-    exec sleep infinity
+    echo "Starting task T5..." >&2
+    exec ros2 launch /home/participant/t5/bringup.launch.py
     ;;
   *)
     echo "Unknown argument: $MODE" >&2
